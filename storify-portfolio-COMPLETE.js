@@ -298,9 +298,9 @@ const ALL_CARDS = [
   {theme:'spark',cat:'furniture',color:'light',name:'Spark Furniture',url:'https://spark-furniture.myeasyorders.com/',img:'https://files.easy-orders.net/1794850971322052041.webp'},
   {theme:'spark',cat:'perfumes',color:'dark',name:'Spark Perfumes',url:'https://spark-perfumes.myeasyorders.com/',img:'https://files.easy-orders.net/1794850971383214248.webp'},
   {theme:'spark',cat:'fashion',color:'light',name:'Spark Men Fashion',url:'https://spark-men-fashion.myeasyorders.com/',img:'https://files.easy-orders.net/1794850971128098992.webp'},
-  {theme:'spark',cat:'electronics',color:'light',name:'Spark Electronics',url:'https://spark-electronics.myeasyorders.com/',img:'https://files.easy-orders.net/1794850966656300086.webp'},
+  {theme:'spark',cat:'electronics',color:'light',name:'Spark Electronics',url:'https://spark-electronics.myeasyorders.com/',img:'https://files.easy-orders.net/1796677084408665523.webp'},
   {theme:'spark',cat:'fashion',color:'light',name:'Spark Fashion',url:'https://spark-fashion.myeasyorders.com/',img:'https://files.easy-orders.net/1794850971303790035.webp'},
-  {theme:'spark',cat:'shoes',color:'light',name:'Spark Bags',url:'https://spark-bags.myeasyorders.com/',img:'https://files.easy-orders.net/1794850963972321802.webp'},
+  {theme:'spark',cat:'shoes',color:'light',name:'Spark Bags',url:'https://spark-bags.myeasyorders.com/',img:'https://files.easy-orders.net/1796677088038811810.webp'},
 
   {theme:'outline',cat:'books',color:'light',name:'Outline Books',url:'https://outline-books.myeasyorders.com',bestSeller:true,img:'https://files.easy-orders.net/1795370025313254241.webp'},
   {theme:'outline',cat:'jewelry',color:'light',name:'Outline Jewelry',url:'https://outline-jewelry.myeasyorders.com',bestSeller:true,img:'https://files.easy-orders.net/1795370039868104287.webp'},
